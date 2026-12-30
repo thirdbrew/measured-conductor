@@ -1,0 +1,7 @@
+{
+  "name": "agent-router",
+  "version": "0.4.3",
+  "homepage": "https://github.com/thirdbrew/measured-conductor",
+  "license": "MIT",
+  "description": "Conductor mode: a button above the prompt box (or /agent-router on|off) makes the main model hand work that a smaller model would do just as well, and independent, sizeable pieces, to subagents on opus, sonnet or haiku, setting each one's effort and model by fixed rules."
+}

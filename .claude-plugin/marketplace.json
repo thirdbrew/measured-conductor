@@ -1,0 +1,5 @@
+{
+  "name": "measured-conductor",
+  "owner": { "name": "thirdbrew" },
+  "plugins": [{ "name": "agent-router", "source": "./" }]
+}
